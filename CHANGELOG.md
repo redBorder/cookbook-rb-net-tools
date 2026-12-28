@@ -1,6 +1,13 @@
 cookbook-rb-net-tools CHANGELOG
 ===============
 
+## 0.1.1
+
+  - Miguel Negrón
+    - [b3bb69e] Merge pull request #5 from redBorder/feature/sbom
+  - manegron
+    - [b3bb69e] Generate the SBOM and the vulnerability report of each release
+
 ## 0.1.0
 
   - Miguel Negrón
