@@ -1,6 +1,13 @@
 cookbook-rb-net-tools CHANGELOG
 ===============
 
+## 0.1.2
+
+  - Miguel Negrón
+    - [77ed152] Merge pull request #6 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [e3653a9] Pin the CI tools and restrict the workflow token
+
 ## 0.1.1
 
   - Miguel Negrón
