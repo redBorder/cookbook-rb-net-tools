@@ -1,6 +1,13 @@
 cookbook-rb-net-tools CHANGELOG
 ===============
 
+## 0.1.3
+
+  - Miguel Negrón
+    - [d3337ca] Merge pull request #10 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [04c7122] Update the pinned actions to their Node 24 versions
+
 ## 0.1.2
 
   - Miguel Negrón
