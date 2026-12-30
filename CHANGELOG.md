@@ -1,6 +1,13 @@
 cookbook-rb-net-tools CHANGELOG
 ===============
 
+## 0.1.4
+
+  - Miguel Negrón
+    - [7144589] Merge pull request #11 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [e36c953] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 0.1.3
 
   - Miguel Negrón
